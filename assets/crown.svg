@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Golden crown">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset="0.45" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#c47a00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#ffd166" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="320" cy="220" rx="300" ry="180" fill="url(#glow)"/>
+  <path d="M150 300 L130 120 L230 210 L320 80 L410 210 L510 120 L490 300 Z"
+        fill="url(#gold)" stroke="#8a5300" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="145" y="295" width="350" height="45" rx="10" fill="url(#gold)" stroke="#8a5300" stroke-width="6"/>
+  <circle cx="130" cy="115" r="18" fill="#ff4fa3" stroke="#8a5300" stroke-width="5"/>
+  <circle cx="320" cy="75" r="22" fill="#3de8ff" stroke="#8a5300" stroke-width="5"/>
+  <circle cx="510" cy="115" r="18" fill="#ff4fa3" stroke="#8a5300" stroke-width="5"/>
+  <circle cx="230" cy="318" r="10" fill="#3de8ff"/>
+  <circle cx="320" cy="318" r="12" fill="#ff4fa3"/>
+  <circle cx="410" cy="318" r="10" fill="#3de8ff"/>
+  <path d="M200 260 L220 250 M300 160 L320 140" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+</svg>
