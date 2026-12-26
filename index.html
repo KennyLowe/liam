@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liam — Officially Amazing</title>
+  <meta name="description" content="The definitive, peer-reviewed, scientifically certified website about how amazing Liam is.">
+  <meta property="og:title" content="Liam — Officially Amazing">
+  <meta property="og:description" content="The definitive website about how amazing Liam is.">
+  <meta property="og:image" content="https://liam.org/assets/hero.png">
+  <link rel="icon" href="assets/crown.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="hero">
+    <picture class="hero-art">
+      <!-- hero.png is rendered by blender/make_assets.py; crown.svg is the fallback -->
+      <img id="hero-img" src="assets/hero.png" alt="A golden 3D LIAM logo wearing a crown"
+           data-fallback="assets/crown.svg" width="640" height="400">
+    </picture>
+    <h1 class="title">LIAM</h1>
+    <p class="tagline">is <span id="typed" aria-live="polite">amazing</span><span class="caret" aria-hidden="true">|</span></p>
+    <a class="cta" href="#reasons">See the evidence ↓</a>
+  </header>
+
+  <main>
+    <section id="stats" class="panel">
+      <h2>Amazingness Metrics</h2>
+      <div class="stats">
+        <div class="stat"><span class="num" data-target="100">0</span><span class="unit">%</span><p>Legend status</p></div>
+        <div class="stat"><span class="num" data-target="9001">0</span><p>Power level</p></div>
+        <div class="stat"><span class="num" data-target="1">0</span><p>Of a kind</p></div>
+        <div class="stat"><span class="num" data-target="24">0</span><span class="unit">/7</span><p>Being awesome</p></div>
+      </div>
+    </section>
+
+    <section id="reasons" class="panel">
+      <h2>Reasons Liam Is Amazing</h2>
+      <ol class="reasons" id="reason-list"></ol>
+      <button id="more" class="cta" type="button">Another reason ✨</button>
+    </section>
+
+    <section id="certificate" class="panel cert">
+      <h2>Certificate of Awesomeness</h2>
+      <p>This certifies that <strong>Liam</strong> has been reviewed by an independent panel of experts and found to be
+        <em>completely, unreasonably amazing</em>.</p>
+      <p class="seal" aria-hidden="true">🏆</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>liam.org · Made with 3D assets built in Blender · <a href="https://github.com/">Source on GitHub</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
