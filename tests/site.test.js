@@ -43,6 +43,6 @@ test("nextReason walks every reason then cycles", () => {
   assert.deepStrictEqual(order, [0, 1, 2, 0]);
 });
 
-test("CNAME points at liam.org", () => {
-  assert.strictEqual(read("CNAME").trim(), "liam.org");
+test("no custom domain is configured", () => {
+  assert.ok(!fs.existsSync(path.join(root, "CNAME")), "CNAME must not exist: the site uses its github.io address");
 });

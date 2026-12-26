@@ -1,4 +1,4 @@
-/* liam.org — client-side effects. No dependencies. */
+/* Liam site — client-side effects. No dependencies. */
 (function () {
   "use strict";
 
